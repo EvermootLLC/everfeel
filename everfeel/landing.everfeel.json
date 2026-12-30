@@ -1,0 +1,40 @@
+{
+  "format": "EverFeel",
+  "version": 1,
+  "name": "Soft landing",
+  "length": 490,
+  "clips": [
+    {
+      "id": 164,
+      "start": 0,
+      "duration": 310,
+      "value": 38,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 0,
+      "duration": 490,
+      "value": 23,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 20,
+      "duration": 170,
+      "value": 12,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 0,
+      "duration": 250,
+      "value": 2,
+      "ease": "Linear",
+      "muted": false
+    }
+  ]
+}

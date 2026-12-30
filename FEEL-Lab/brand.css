@@ -1,0 +1,169 @@
+:root{
+  --accent:#e7bd73;
+  --accent-hover:#ffda95;
+  --accent-ink:#20170a;
+  --accent-soft:#e7bd7316;
+  --accent-edge:#e7bd7333;
+}
+.preview-error{max-width:min(85%,30rem);display:grid;gap:10px;justify-items:center;overflow-wrap:anywhere;text-align:center;color:#d9dde5}
+.preview-error strong{font-weight:600;color:var(--accent)}
+.preview-error button{border-radius:6px;padding:9px 16px;background:var(--accent);color:var(--accent-ink)}
+#display[data-renderer=canvas]~.utilities .fps:before,#viewport[data-renderer=canvas]~#frames:before{content:"Canvas";color:var(--accent)}
+.views{display:inline-flex;align-items:center;flex:none;gap:2px;padding:3px;background:#14161a;border:1px solid #33353a;border-radius:9px}
+.views>*{display:grid;place-items:center;color:#cdd0d6;min-height:32px;height:32px;padding:0 15px;border-radius:6px;font:600 14px "Segoe UI",Arial,sans-serif;text-decoration:none}
+.views a:hover,.views button:hover{background:#ffffff10;color:white}
+.views [aria-current=page]{color:var(--accent);background:var(--accent-soft);box-shadow:inset 0 0 0 1px var(--accent-edge)}
+.views a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:940px){.views>*{font-size:13px;padding-inline:10px}}
+@media(max-width:540px){.brand b{display:none}.views>*{padding-inline:7px;font-size:12px;min-height:30px;height:30px}.views{padding:2px}}
+/* Shared header geometry, including the controls moved into an expanded preview. */
+body{--bar:74px}
+header{grid-column:1/-1;display:flex;align-items:center;gap:20px;z-index:6;padding:0 2.1vw;background:#090b0b;border-bottom:1px solid #ffffff24}
+header .grow{flex:1}
+/* Only the workspace crossfades. The toolbar stays in place and interactive. */
+header{view-transition-name:everfeel-header}
+::view-transition{pointer-events:none}
+::view-transition-group(*),::view-transition-old(root),::view-transition-new(root){animation-duration:150ms;animation-timing-function:ease-out}
+::view-transition-old(everfeel-header){animation:none;opacity:0}
+::view-transition-new(everfeel-header){animation:none;mix-blend-mode:normal}
+@media(prefers-reduced-motion:reduce){::view-transition-group(*){animation-duration:0s}}
+header button,header a{min-height:0}
+header button:focus-visible,header a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.browse{display:none;justify-content:center;align-items:center;flex:none;width:36px;height:36px;padding:0;border:1px solid #ffffff22;border-radius:8px;background:#14171dba;color:#cbd0d8}
+.aux{color:#c3c8d0;height:36px;gap:9px;padding:0 6px;border-radius:6px;font:13px "Segoe UI",Arial,sans-serif}
+.aux.sound{padding:0 8px;color:#c3c8d0;background:none}
+.aux:hover,.browse:hover{background:#ffffff0b;color:#fff}
+#feel{flex:none;gap:5px;border-left:1px solid #34363b;border-radius:0;padding:3px 0 3px 20px;font:600 15px "Segoe UI",Arial,sans-serif;color:#f4f6f7}
+#feel:hover{background:none}
+#feel strong{min-width:31px;text-align:left;color:#a1a7b0;font:700 14px Arial,sans-serif;letter-spacing:.4px}
+#feel[aria-checked=true] strong{color:var(--accent)}
+#feel .switch{position:relative;margin-left:3px;width:47px;height:26px;border-radius:15px;background:#3b4048;transition:background .18s}
+#feel .switch:before{content:none}
+#feel .switch:after{content:"";position:absolute;top:3px;left:3px;height:calc(100% - 6px);aspect-ratio:1;background:#e9edf1;border-radius:50%;transition:left .18s}
+#feel[aria-checked=true] .switch{background:var(--accent)}
+#feel[aria-checked=true] .switch:after{left:24px;background:var(--accent-ink)}
+.expanded #feel{padding:0 5px;border:0}
+header .brand{display:flex;height:40px;padding:0;align-items:center;gap:10px;flex:none;color:#faf8f4;user-select:none;touch-action:manipulation;border-radius:7px}
+.brand::before{content:"";width:49px;aspect-ratio:2;background:url("infinity.svg") center/contain no-repeat}
+.brand b{font:400 24px/1 "Century Gothic","Avenir Next","Segoe UI",sans-serif;letter-spacing:-1px}
+@media(max-width:940px){
+  header .brand{gap:7px}
+  .brand::before{width:40px}
+  .brand b{font-size:21px}
+}
+@media(max-width:480px){
+  .brand::before{width:34px}
+  .brand b{font-size:18px}
+}
+
+/* Shared AI Kit in Stations and Studio. */
+#dialogBody{padding:20px 23px}
+header #ai{display:inline-flex;align-items:center;gap:5px;height:36px;padding-inline:7px;border-radius:6px;color:#efcf9a;font:600 14px "Segoe UI",Arial,sans-serif;flex:none}
+header #ai:hover{color:var(--accent-hover);background:var(--accent-soft)}
+.kitPick,.kitActions{display:flex;gap:5px;align-items:center;margin:14px 0;flex-wrap:wrap}
+.kitPick{background:#101216;padding:4px;border-radius:8px}
+.kitPick button{flex:auto;font-size:13px}
+.kitPick button[aria-pressed=true]{background:#2b323c;color:#f6f9ff}
+.kitField{margin-top:16px;font-weight:500}
+#dialogBody textarea{font:14px/1.45 "Segoe UI",sans-serif;padding:9px 11px;width:100%;display:block;margin-top:6px;background:#101216;color:var(--ink,#eff2f7);resize:vertical;border-radius:6px;border:1px solid #39424d}
+#dialogBody textarea:focus{outline:1px solid var(--accent)}
+#kitScript{font-size:13px}
+.profileBox{background:#10151c;border:1px solid #303b48;border-radius:9px;padding:12px;margin-top:12px;font-size:13px}
+.profileBox strong{color:var(--accent)}
+.profileBox p{margin:6px 0 10px}
+.profileBox summary{margin-top:9px;cursor:pointer;color:#f3d29a}
+#kitReport{display:block;color:#d0bea0;margin-top:4px}
+#dialogBody #kitProfile{font:12px/1.4 var(--mono)}
+#kitNeeds{font-size:12px;color:#a2b0c0;overflow-wrap:anywhere}
+#kitPaste{margin-left:auto}
+#warning{overflow-wrap:anywhere;color:#ffada6;font-size:13px;margin-top:10px}
+#kitSequence{overflow-wrap:anywhere;color:var(--accent)}
+#dialogBody [hidden]{display:none!important}
+
+/* Shared offline skill chooser in Stations and Studio. */
+#downloadSkill{color:var(--accent);border:1px solid #e7bd7340;border-radius:7px;background:#e7bd730c;gap:7px;flex:none;padding:0 12px;height:36px;font:600 13px "Segoe UI",Arial,sans-serif}
+#downloadSkill:hover{color:var(--accent-hover);background:#e7bd731c;border-color:#e7bd7370}
+#skillDialog{
+ width:min(466px,calc(100vw - 24px));max-width:100%;max-height:calc(100dvh - 32px - env(safe-area-inset-top) - env(safe-area-inset-bottom));
+ padding:24px;overflow:auto;overscroll-behavior:contain;border-radius:15px;border:1px solid #414247;
+ background:#15171b;color:#f4f3ef;box-shadow:0 28px 96px #0009;text-align:left;font:14px/1.5 "Segoe UI",Arial,sans-serif
+}
+#skillDialog::backdrop{background:#030507ba;backdrop-filter:blur(4px)}
+#skillDialog [hidden]{display:none}
+#skillDialog p{color:#bbc1ca;font:inherit}
+.skillHead,.skillPromptHead{display:flex;align-items:center;justify-content:space-between;gap:8px}
+#skillHeading{margin:0;font:400 26px/1.25 Georgia,serif;letter-spacing:-.4px;color:var(--accent)}
+#skillClose{width:32px;height:32px;flex:none;border-radius:6px;color:#c3c8d0}
+.skillHead{margin-bottom:6px}
+.skillChoices{display:flex;gap:4px;margin:18px 0 12px;padding:4px;border:1px solid #32353b;border-radius:10px;background:#0d0f12}
+.skillChoices button{flex:1;min-width:0;padding:0 3px;white-space:nowrap;height:38px;font-weight:600;color:#bfc4cb;border-radius:6px;position:relative;gap:0}
+.skillChoices svg{display:none}
+.skillChoices button[aria-pressed=true]{background:#2c271f;color:var(--accent-hover);box-shadow:inset 0 0 0 1px #e7bd7344}
+.skillChoices button[aria-pressed=true] svg{display:block;position:absolute;right:11px}
+#skillDialog .skillInclude{display:flex;align-items:center;margin:0 0 13px;gap:8px;color:#cdd2da;font-size:13px}
+#skillDialog label.skillInclude{cursor:pointer}
+#skillDialog #skillTimeline{flex:none;margin:0;width:16px;height:16px;padding:0;accent-color:var(--accent)}
+.skillInclude span{flex:1;color:#a9b0ba;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:right}
+#skillSave{height:43px;width:100%;gap:8px;color:var(--accent-ink);background:var(--accent);font-weight:650;border-radius:7px}
+#skillSave:hover{background:var(--accent-hover)}
+#skillStatus:not(:empty){font-size:13px;color:var(--accent-hover);margin-top:9px;overflow-wrap:anywhere}
+.skillGuide{border-top:1px solid #32353b;margin-top:20px;padding-top:17px}
+#skillDialog h3{font:600 15px/1.4 "Segoe UI",Arial,sans-serif;margin:0;color:#f4f3ef;letter-spacing:0}
+#skillDialog ol{margin:10px 0 0;padding-left:20px;color:#c8ced7}
+#skillDialog li{padding-left:4px;margin-top:6px}
+#skillDialog li::marker{font-weight:600;color:var(--accent)}
+#skillDialog code,.kitInstaller code{font:13px var(--mono);color:#ffdc9c;overflow-wrap:anywhere}
+#skillChat,.kitInstaller{margin:12px 0;font-size:13px}
+#skillChat summary,.kitInstaller summary{color:var(--accent);cursor:pointer;line-height:1.65}
+#skillChat p,.kitInstaller p{margin-top:6px}
+#skillDownload{border:1px solid #414247;margin-top:8px}
+.skillPromptHead{margin:15px 0 6px}
+#skillCopy{gap:6px;padding:0 6px;min-height:30px;font-size:13px;color:var(--accent);border-radius:6px}
+#skillDialog #skillPrompt{font-size:13px;user-select:text;padding:11px 13px;border-radius:8px;border:1px solid #30343b;background:#0e1014;color:#dce0e7;overflow-wrap:anywhere}
+#skillDialog>.skillPromptHead+#skillPrompt{font:700 22px/1.3 var(--mono);color:var(--accent-hover);text-align:center;padding:14px}
+#skillPrompt:focus-visible,#skillChat summary:focus-visible,.kitInstaller summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-height:800px){body{--bar:64px}}
+@media(max-width:1110px){header{gap:13px;padding-inline:16px}#feel{padding-left:16px}}
+@media(max-width:940px){
+ body{--bar:62px}
+ header{gap:9px;padding-inline:12px}
+ .browse{display:inline-flex}
+ .shortcuts span{display:none}
+}
+@media(max-width:870px){#downloadSkill{height:32px;width:32px;padding:0}#downloadSkill span{display:none}}
+@media(max-width:800px){header{gap:7px}#feel{padding-left:10px}}
+@media(max-width:740px){
+ .browse{width:32px;height:32px}
+ .aux,.aux.sound{padding:0 3px}
+ #feel{font-size:13px;gap:3px}
+ #feel strong{min-width:25px;font-size:12px}
+ #feel .switch{width:34px;height:20px}
+ #feel[aria-checked=true] .switch:after{left:17px}
+}
+@media(max-width:680px){header .brand b{display:none}}
+@media(max-width:600px){header #ai i{display:none}header #ai{padding-inline:3px;font-size:13px}}
+@media(max-width:560px){header{gap:5px;padding-inline:7px}#feel{padding-left:5px}}
+@media(max-width:510px){header #feel span{display:none}}
+@media(max-width:440px){header #feel strong{display:none}}
+@media(max-width:400px){
+ header{gap:3px;padding-inline:5px}
+ header .brand::before{width:32px}
+ #skillDialog{padding:18px}#skillHeading{font-size:23px}.skillChoices button[aria-pressed=true] svg{display:none}.skillChoices button{font-size:13px}
+}
+@media(max-width:380px){
+ header .views>*{padding-inline:4px}
+ .browse,header #downloadSkill{width:29px}
+ header #feel{padding-left:3px}
+ header .aux{padding-inline:1px}
+}
+@media(max-width:359px){
+ header #ai span{display:none}
+ header #ai i{display:block}
+ header #ai{width:25px}
+ header{gap:2px;padding-inline:3px}
+ header .views>*{padding-inline:2px}
+}
+@media(max-height:660px){body{--bar:52px}}
+@media(max-height:530px){body{--bar:48px}}
+
+@media(max-width:555px){.kitPick{display:grid;grid-template-columns:1fr 1fr}.kitPick button{padding:5px 2px;min-height:34px}}

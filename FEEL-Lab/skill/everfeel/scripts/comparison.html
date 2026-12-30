@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EverFeel · Visual comparison</title>
+<style>
+:root{color-scheme:dark;--gold:#ecc780;--ink:#f1f1ef;--muted:#b2b6bf;--line:#34373e;--surface:#171a20}
+*{box-sizing:border-box}
+body{margin:0;background:#0e1014;color:var(--ink);font:15px/1.45 "Segoe UI",system-ui,sans-serif}
+main,header{margin:auto;width:min(1392px,94%)}
+header,nav,.bar,figure>div:first-child,footer,.tabs{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{height:66px;border-bottom:1px solid var(--line)}
+header strong{font-size:22px;letter-spacing:-.8px;font-weight:500;display:flex;align-items:center;gap:10px}
+svg{width:40px;color:var(--gold)}
+small,.tag,th{font:600 12px/1.4 Consolas,monospace;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+h1{font-size:clamp(28px,3vw,42px);line-height:1.1;letter-spacing:-.04em;margin:0}h2{font-size:19px;margin:0 0 9px}
+p{color:var(--muted);margin:7px 0;max-width:92ch;overflow-wrap:anywhere}
+.intro{margin:26px 0 20px}.intro .tag{color:var(--gold);display:block;margin-bottom:7px}
+a{color:var(--gold);text-underline-offset:3px}
+button,select,.action{font:600 14px/1.35 'Segoe UI',system-ui,sans-serif;color:inherit;background:#1c2028;border:1px solid var(--line);padding:10px 13px;border-radius:7px;cursor:pointer}
+button:hover,select:hover{border-color:#a58c62}
+button[aria-pressed=true]{color:var(--gold);background:#29251f;border-color:#755e3e}
+.action{font-size:14px;font-weight:650;background:var(--gold);color:#221805;text-decoration:none}
+nav{border-block:1px solid var(--line);padding:12px 0}
+.tabs{justify-content:flex-start;gap:6px}
+.tabs button span{opacity:.8;font:12px Consolas,monospace;padding-left:7px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:18px 0}
+figure{min-width:0;margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--surface)}
+figure>div:first-child{padding:10px 14px}
+figure .tag{color:var(--gold)}
+select{max-width:100%;font-weight:600;font-size:15px;padding:7px 12px}
+.image{overflow:hidden;position:relative;background:#090b0d}
+img{position:absolute;display:block}
+figcaption{padding:9px 15px;color:var(--muted);font-variant-numeric:tabular-nums;font-size:14px}
+#reason{color:var(--gold);font-size:15px;font-weight:600;margin-top:10px}
+.summary{padding:16px 0 26px}
+table{border-collapse:collapse;width:100%;text-align:left}
+td,th{border-bottom:1px solid var(--line);padding:10px 14px;font-variant-numeric:tabular-nums}
+tr.best{background:#e8bc7110;color:var(--gold)}
+td:first-child{min-width:140px}td:last-child{width:34%;color:var(--muted);font-size:14px}
+.scroll{overflow:auto}details{padding:18px 0;border-top:1px solid var(--line)}summary{cursor:pointer;font-weight:600}
+footer{padding:14px 0 35px;color:var(--muted);font-size:13px}
+[hidden]{display:none!important}
+@media(max-width:740px){.pair{grid-template-columns:1fr;gap:10px}header{height:56px}.intro{margin:18px 0}header small{font-size:10px;letter-spacing:0}button,select,.action{font-size:13px;padding:8px}.tabs button span{display:none}.bar{align-items:start}.tabs{gap:4px}figcaption{font-size:13px}.scroll table{min-width:700px}}
+</style>
+<header><strong><svg viewBox="0 0 64 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="5" d="M32 16C24 4 20 3 15 3a13 13 0 1 0 0 26c7 0 12-6 17-13C40 4 44 3 49 3a13 13 0 1 1 0 26c-7 0-12-6-17-13Z"/></svg>EverFeel</strong><small>Visual comparison</small></header>
+<main>
+ <section class="intro"><div class="bar"><div><span class="tag" id="status"></span><h1></h1></div><a hidden id="save" class="action" href="selected.plan.json" download>Download selected plan ↓</a></div>
+ <p id="brief"></p><p id="reason"></p></section>
+ <section id="viewer">
+  <nav><div class="tabs" id="timeline" role="group" aria-label="Replay frames"></div>
+   <div class="tabs"><button id="crop" aria-pressed="false">Focus area</button><button id="quiet" aria-pressed="false">Reduced motion</button></div></nav>
+  <div class="pair"></div>
+  <div class="bar"><p id="target"></p><small id="time"></small></div>
+ </section>
+ <section class="summary"><h2>Results</h2><div class="scroll"><table>
+  <thead><tr><th>Plan</th><th>Fit / 100</th><th>Focus Δ</th><th>Outside Δ</th><th>Draw p95</th><th>Checks</th></tr></thead>
+  <tbody></tbody></table></div></section>
+ <details><summary>How the comparison works</summary>
+  <p id="method"></p><p id="guard"></p>
+  <p>Fit measures the amount and location of visual change. Review readability, material, timing and sound in the game before adopting a plan. Draw p95 measures elapsed time around the game's draw call in this browser. GPU completion time and screenshot capture are excluded.</p>
+  <p>Bypass forces the effects engine off inside the test browser. The game's own switch may still show ON. A reduced-motion preview appears only for candidates that reached that check. Reduced previews show their own pixel differences. The results table lists the normal-motion run.</p>
+  <p id="host"></p>
+ </details>
+ <footer><span>Local replay · Original files preserved</span><div><a href="report.json">Evidence JSON</a> · <a href="comparison.json">Replay settings</a></div></footer>
+</main>
+<script>
+const data=/*REPORT*/
+const $=s=>document.querySelector(s),text=(s,v)=>$(s).textContent=v
+const {rows,shots,rules,viewport,off}=data
+const winner=rows.find(r=>r.id===data.pick)
+const options=[{...off,id:'off',name:'Bypass'},...rows]
+const pct=v=>v==null?'—':v.toFixed(2)+'%'
+const add=(parent,tag,copy)=>{const el=document.createElement(tag);parent.append(el);if(copy!=null)el.textContent=copy;return el}
+document.title=data.name+' · EverFeel'
+text('h1',data.name)
+text('#brief',data.hypothesis)
+text('#status',({keep:'Keep current',select:'Selected',review:'Review needed',blocked:'Comparison blocked'})[data.decision]+(winner?'  /  '+winner.id+' · '+winner.name:''))
+text('#reason',data.reason)
+$('#save').hidden=!winner
+if(winner&&data.selected){
+ const blob=new Blob([JSON.stringify(data.selected,null,2)+'\n'],{type:'application/json'})
+ $('#save').href=URL.createObjectURL(blob)
+ $('#save').download='selected.plan.json'
+}
+text('#method','Each frame is compared with the same instant in bypass. A pixel counts if any RGB channel differs by at least '+rules.threshold+' levels. Fit averages how close the changed share of the focus area comes to each target. Missing the target by its full size earns zero. Outside changes deduct up to 15 points per frame.')
+text('#guard','Outside limit '+rules.maxSpill+'% · Recovery limit '+rules.maxRecovery+'% · Repeat tolerance '+rules.maxNoise+'% · Minimum fit '+rules.minFit+' · Minimum lead '+rules.minLead+' points. State and accepted events must match the replay expectations.')
+text('#host',viewport.width+' × '+viewport.height+' · Chromium '+data.browser+' · Bypass state '+(off?.outcomes||[]).join(' → '))
+let index=0,focus=false,reduced=false
+const controls=shots.map((s,i)=>{
+ const b=add($('#timeline'),'button',s.label)
+ add(b,'span',s.ms+' ms')
+ b.onclick=()=>{index=i;render()}
+ return b
+})
+const panels=['Left','Right'].map((side,i)=>{
+ const figure=add($('.pair'),'figure'),top=add(figure,'div'),select=add(top,'select'),tag=add(top,'span')
+ tag.className='tag'
+ select.setAttribute('aria-label',side+' treatment')
+ for(const r of options)add(select,'option',r.id==='off'?'FEEL OFF':r.id+' · '+r.name).value=r.id
+ select.value=i?(winner&&winner.id!=='A'?winner.id:rows[1]?.id??'off'):'A'
+ select.onchange=render
+ const view=add(figure,'div'),image=add(view,'img'),caption=add(figure,'figcaption')
+ view.className='image'
+ return ()=>{
+  const row=options.find(r=>r.id===select.value)
+  if(!row)return
+  const run=reduced&&row.id!=='off'?row.reduced:row
+  tag.textContent=row===winner?'Selected':row.id==='off'?'Reference':row.id==='A'?'Original':'Challenger'
+  const s=shots[index],m=run?.metrics?.[index],file=run?.images[index]
+  const [x,y,w,h]=focus?s.focus:data.crop||[0,0,1,1]
+  view.style.aspectRatio=(viewport.width*w)/(viewport.height*h)
+  image.hidden=!file
+  if(file){
+   image.src=file
+   image.alt=row.name+' · '+s.label
+   Object.assign(image.style,{width:100/w+'%',height:100/h+'%',left:-100*x/w+'%',top:-100*y/h+'%'})
+  }
+  caption.textContent=!file?'No capture for this mode':row.id==='off'?'Bypass · no active effects':'Focus '+pct(m?.focus)+'  ·  Outside '+pct(m?.spill)
+  if(file){const link=add(caption,'a','Full frame ↗');link.style.float='right';link.href=file;link.target='_blank';link.rel='noopener'}
+ }
+})
+function render(){
+ const s=shots[index]
+ $('#viewer').hidden=!rows.length
+ controls.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===index)))
+ $('#crop').setAttribute('aria-pressed',String(focus))
+ $('#quiet').setAttribute('aria-pressed',String(reduced))
+ for(const show of panels)show()
+ text('#target',s.rest?'Recovery · return to the bypass frame':'Target · '+s.target+'% change in the focus area')
+ text('#time','Step '+s.step+'  /  +'+s.ms+' ms')
+ $('tbody').replaceChildren()
+ for(const row of rows){
+  const tr=add($('tbody'),'tr'),m=row.metrics[index]
+  if(row===winner)tr.className='best'
+  const name=add(tr,'td')
+  add(name,'a',row.id+' · '+row.name).href=row.id+'.plan.json'
+  for(const cell of [row.score?.toFixed(1)??'—',pct(m?.focus),pct(m?.spill),row.p95!=null?row.p95.toFixed(1)+' ms':'—',row.errors.join(' · ')||(row===winner?'Selected · replay confirmed':'Passed')])add(tr,'td',cell)
+ }
+}
+$('#crop').onclick=()=>{focus=!focus;render()}
+$('#quiet').onclick=()=>{reduced=!reduced;render()}
+render()
+</script></html>

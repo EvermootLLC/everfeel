@@ -1,0 +1,9 @@
+{
+  "name": "Soft landing",
+  "clips": [
+    { "effect": "squash-and-stretch", "duration": 310, "value": 38 },
+    { "effect": "particle-burst", "duration": 490, "value": 23 },
+    { "effect": "impact-kick", "at": 20, "duration": 170, "value": 12 },
+    { "effect": "sound-hit", "duration": 250, "value": "Thump" }
+  ]
+}

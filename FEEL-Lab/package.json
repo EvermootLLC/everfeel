@@ -1,0 +1,21 @@
+{
+  "name": "everfeel",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "node make-index.cjs && node build.cjs",
+    "test:canvas": "node navigation-test.cjs --canvas && node examples-test.cjs --canvas && node catalog-test.cjs --canvas && node studio-test.cjs --canvas",
+    "release:check": "node release-check.cjs",
+    "test:download": "node download-test.cjs",
+    "test:vehicles": "node vehicle-geometry-test.cjs && node truck-audio-test.cjs && node vehicles-browser.cjs && node vehicles-browser.cjs --canvas",
+    "test:actions": "node action-audio-test.cjs && node action-controls-test.cjs && node action-stations-test.cjs",
+    "test:phases": "node response-test.cjs && node adaptive-test.cjs",
+    "test": "node response-test.cjs && node adaptive-test.cjs && node direction-test.cjs && node header-test.cjs && node navigation-test.cjs && node download-test.cjs && node startup-test.cjs && node kit-test.cjs && node browser-check.cjs && node test.cjs && node action-stations-test.cjs && node examples-test.cjs && node catalog-test.cjs && node studio-test.cjs && node studio-flow-test.cjs && node swarm-test.cjs && node game-check.cjs && node skill-test.cjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1",
+    "three": "0.186.1"
+  }
+}

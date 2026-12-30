@@ -1,0 +1,3 @@
+# Preserve the exact release bytes, including embedded source templates.
+* -text
+*.zip binary

@@ -1,0 +1,845 @@
+{
+  "format": "EverFeel release 1",
+  "sourceSHA256": "22b2860fbba946f5198ca8281ac4716a174e304f47e405aced9576d8c2b25e60",
+  "target": "WebGL 2 or Canvas 2D preview",
+  "entry": "EverFeel.html",
+  "toolchain": {
+    "node": "24.24.0",
+    "pnpm": "11.25.0",
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1",
+    "three": "0.186.1"
+  },
+  "files": [
+    {
+      "path": ".gitattributes",
+      "size": 94,
+      "sha256": "b694d728388070c4e873b91715b08d2dbe461e6ff2afb520da3ea3f34925c1ff"
+    },
+    {
+      "path": ".gitignore",
+      "size": 60,
+      "sha256": "37c259cb4f6265c415ef42642861022e071463c09bbb5698621f60933ac9471c"
+    },
+    {
+      "path": "EverFeel-Claude.zip",
+      "size": 541256,
+      "sha256": "4bbaeebc5267563ca11f20ba48195837453623f0a0ce7ed5934422aada821101"
+    },
+    {
+      "path": "EverFeel-Codex.zip",
+      "size": 541620,
+      "sha256": "2d8d5596862b200b692b31a8062d43997d0c8473a9f9e660fa6fe104d021e7cc"
+    },
+    {
+      "path": "EverFeel-Grok.zip",
+      "size": 541256,
+      "sha256": "4bbaeebc5267563ca11f20ba48195837453623f0a0ce7ed5934422aada821101"
+    },
+    {
+      "path": "EverFeel-Skill.zip",
+      "size": 549262,
+      "sha256": "9db8bbc22e9b030f9428bd39169fd2a1f9b981d8f7042693b01a115ca61ae22d"
+    },
+    {
+      "path": "EverFeel-example.html",
+      "size": 725148,
+      "sha256": "c1cb08403af5ac7062d4f9a0889e248c816a5ad45eaecaf496704447cc834aa6"
+    },
+    {
+      "path": "EverFeel-kit.zip",
+      "size": 423362,
+      "sha256": "8ffcff58d1a1a58fee44adcd3b0c07d37eae18a7eceb4e9d461b5c33ae5ad32b"
+    },
+    {
+      "path": "EverFeel.html",
+      "size": 1748483,
+      "sha256": "652d888a7b959409a481a5d7a2a2d219803230af4ca46dee729dcdbf6a68103e"
+    },
+    {
+      "path": "FEEL-Lab/.gitignore",
+      "size": 58,
+      "sha256": "0adb8c71e7a250d4bcbccb453ebbe6cd177e8df183e29e8473fc36cf10a6d19b"
+    },
+    {
+      "path": "FEEL-Lab/Hyper-Swarm.everfeel.json",
+      "size": 9992,
+      "sha256": "9f054eb83f1adc725898f5189c8cb7eb99617d186c58d702e84c0ed341cb9e48"
+    },
+    {
+      "path": "FEEL-Lab/Impact-burst.everfeel.json",
+      "size": 792,
+      "sha256": "0de8bc290040435a80f8036495fa42799ae58721c76a128de407a78cea7c833a"
+    },
+    {
+      "path": "FEEL-Lab/README.md",
+      "size": 23769,
+      "sha256": "d234516cb9105485b2bd8d9ec5a62a7fa430e04a11e38e5de3feaf067c70a4b7"
+    },
+    {
+      "path": "FEEL-Lab/action-audio-test.cjs",
+      "size": 4880,
+      "sha256": "995d494d20dd362bd9a001f27dd29b50c136b6d84494da18386c586c9c87d410"
+    },
+    {
+      "path": "FEEL-Lab/action-controls-test.cjs",
+      "size": 4623,
+      "sha256": "c62c34dd948bd9c9e717f7c7f2dc65f38cd444c1f5b95af8a4e9654ae42ed9b1"
+    },
+    {
+      "path": "FEEL-Lab/action-stations-test.cjs",
+      "size": 3870,
+      "sha256": "820e5f9b2fac69912b67b9c969e6014c2c2500bef9c5278a8ab4046d236c11ae"
+    },
+    {
+      "path": "FEEL-Lab/action-stations.js",
+      "size": 16734,
+      "sha256": "ca913df8b530dac8d96a323068f8f88971d70fddc7ef67ecddaf92cf669dbf90"
+    },
+    {
+      "path": "FEEL-Lab/adaptive-test.cjs",
+      "size": 5436,
+      "sha256": "5b07234bbfc693cc8e04dc1d1b5a06664b43e3a01318d97fc4c0f38d3eb42d9a"
+    },
+    {
+      "path": "FEEL-Lab/advanced-stations.js",
+      "size": 28366,
+      "sha256": "6e217424ea935e122e6a809568a794466b4d179e1f323c11b013aa826b2aecfe"
+    },
+    {
+      "path": "FEEL-Lab/ai.js",
+      "size": 14302,
+      "sha256": "ff9f3110ad0d36cf1f60ae6774d57e25c68dd0eb80cb0779bdcb00b3dce185c4"
+    },
+    {
+      "path": "FEEL-Lab/audio-effects.js",
+      "size": 10755,
+      "sha256": "c564d345e9cb0f63a28d0697331285b2f3ea9eab0291a3c5072994ffbd437c1d"
+    },
+    {
+      "path": "FEEL-Lab/audio-review.cjs",
+      "size": 500,
+      "sha256": "b319c603504aa7edf8d3af27e0e2f4c0e366718196fce15cbaebe6a73fe84e03"
+    },
+    {
+      "path": "FEEL-Lab/audio-synthesis.js",
+      "size": 1099,
+      "sha256": "303e3e362c82b949a39bcde5a458ff5e98ea5470f9b1da4d3ca45172681e0c20"
+    },
+    {
+      "path": "FEEL-Lab/brand.css",
+      "size": 11253,
+      "sha256": "c068c01c9befc9e0f427e8304bed55b0ffd7cb4242b964e0b373ffc9e55fcc7c"
+    },
+    {
+      "path": "FEEL-Lab/browser-check.cjs",
+      "size": 5321,
+      "sha256": "30a4a6a8899e89730650b46166855dbc809ce7b5335f275e5df4e3402e5950a0"
+    },
+    {
+      "path": "FEEL-Lab/build.cjs",
+      "size": 3967,
+      "sha256": "c61224bd4e1f21fd32a6f663f2714d50314c5aa517f0ab2983259a2d286b9b8a"
+    },
+    {
+      "path": "FEEL-Lab/canvas-renderer.js",
+      "size": 15018,
+      "sha256": "5aad37fdacacca21485de608d8142dd07017ad00be0eb50c6db3da1ec98aec75"
+    },
+    {
+      "path": "FEEL-Lab/car-audio.js",
+      "size": 5198,
+      "sha256": "28d5301518980af60d979b9c654e0b6521c2763da97040071609e51a188137e4"
+    },
+    {
+      "path": "FEEL-Lab/car-effects.js",
+      "size": 7165,
+      "sha256": "59d052a992f09f348f17ed069e837d58e64362ff04dd2125b0d789ad3d338b30"
+    },
+    {
+      "path": "FEEL-Lab/catalog-test.cjs",
+      "size": 5043,
+      "sha256": "b44194a00b9733ba1c330c7f33613e4386cdcd62edd4e83a28a4ab2935ff7c6b"
+    },
+    {
+      "path": "FEEL-Lab/catalog.json",
+      "size": 5582,
+      "sha256": "40f43a2ca7e5854f6946ad87d0ddbb6f58c35b0b37fe2044812205eb891c6410"
+    },
+    {
+      "path": "FEEL-Lab/categories-test.cjs",
+      "size": 1777,
+      "sha256": "a0b68cc3c5c8accd4c5e460d4bfad2da651e5a591e4551f95de92bdbf044ab9a"
+    },
+    {
+      "path": "FEEL-Lab/categories.js",
+      "size": 2462,
+      "sha256": "5bf3038db1d3ff1a2ed56387863cf27de7f5419b2e0b561bd6850a87191e7b0c"
+    },
+    {
+      "path": "FEEL-Lab/dependencies.cjs",
+      "size": 626,
+      "sha256": "f465b44801375460d3fb1c9c12294ee6dda9ef9317ac3a2ab2d7335142dde440"
+    },
+    {
+      "path": "FEEL-Lab/dialogs.js",
+      "size": 1102,
+      "sha256": "453c39e0ba5c9ae6347226debffe044c1935ac677931e612f7f9f18e30646415"
+    },
+    {
+      "path": "FEEL-Lab/direction-test.cjs",
+      "size": 7865,
+      "sha256": "d4b469735706d56821b1b84b4e5501f5a8897a35d357cbabee1d2244dcb99e68"
+    },
+    {
+      "path": "FEEL-Lab/download-test.cjs",
+      "size": 13079,
+      "sha256": "8d663b0d81e7822e7efd47a525e3d12192f5bb12870dd5449ea93458c51372a6"
+    },
+    {
+      "path": "FEEL-Lab/download.js",
+      "size": 6459,
+      "sha256": "fbcf0a052b06e97000a973f10b8d315f50e9390612e2838bcd93df8c5a55ceb0"
+    },
+    {
+      "path": "FEEL-Lab/drift-road.js",
+      "size": 3174,
+      "sha256": "4c0930fabd1ed76ea8bb1e4612ba6204e34889aca497ef626e8175c24bbefe23"
+    },
+    {
+      "path": "FEEL-Lab/entry.js",
+      "size": 2974,
+      "sha256": "1b1787c9bb3f216b054756903aa1c16b24836c550707b806ce941cfd416d9c29"
+    },
+    {
+      "path": "FEEL-Lab/example/adapter-check.js",
+      "size": 6878,
+      "sha256": "f1e6f1db548f842e2336d78169393d44a612593097bb827444f9dbcec406b936"
+    },
+    {
+      "path": "FEEL-Lab/example/charge.recipe.json",
+      "size": 657,
+      "sha256": "a226675d2aa98e2b36c0b9931cd4896d8b792868a9c861854df54ce9818d654b"
+    },
+    {
+      "path": "FEEL-Lab/example/check.js",
+      "size": 6763,
+      "sha256": "d839f92a8adf7267e2a9d51178c43f7addf0895c55bccfba38a1b405c55b6908"
+    },
+    {
+      "path": "FEEL-Lab/example/fixture.js",
+      "size": 1110,
+      "sha256": "ddaefae4842e7791d067998cd49878ecf7993bcfa82af886b3806f8bf7f85c79"
+    },
+    {
+      "path": "FEEL-Lab/example/game.js",
+      "size": 6984,
+      "sha256": "fe01f1c4a244cd47b484f04524cc34f4083cec2e1baaa2f77013d9207ee54b72"
+    },
+    {
+      "path": "FEEL-Lab/example/index.html",
+      "size": 2980,
+      "sha256": "a929224d93b9ebbc9a2806f5c881be7cd68c90c6122337955f925ab6febf440b"
+    },
+    {
+      "path": "FEEL-Lab/examples-test.cjs",
+      "size": 10503,
+      "sha256": "ec0dded10b09d5e019761a937d92f0f718a6636bd97d48001a4b3fa086d3574e"
+    },
+    {
+      "path": "FEEL-Lab/feedback-index.md",
+      "size": 24051,
+      "sha256": "bebca3acd90deed750860ea5b127dade195a7d1adac4b740fa73a198b92fe54f"
+    },
+    {
+      "path": "FEEL-Lab/firearm-audio.js",
+      "size": 3758,
+      "sha256": "25e99082e9ad4657ab369904cb38aacfe22a84d36f0acb603b80c8b944a020bc"
+    },
+    {
+      "path": "FEEL-Lab/flow.js",
+      "size": 8608,
+      "sha256": "40feb3f4d459454ba56fdc74ccc807359b0534680fd7be5717c8716fd837d878"
+    },
+    {
+      "path": "FEEL-Lab/game-adapters.js",
+      "size": 20205,
+      "sha256": "fbe03e3385067cd7d1b1e52d2615388711ab15376db04e4717577572c6049447"
+    },
+    {
+      "path": "FEEL-Lab/game-check.cjs",
+      "size": 7856,
+      "sha256": "441e0143f17ac14fdf914ed1b7628676314897994ffc88f08fec1b4c22724493"
+    },
+    {
+      "path": "FEEL-Lab/game-response.js",
+      "size": 3428,
+      "sha256": "0a8ea0ae3ba3e9ef4a9c52bd865718f8a73b4380bd119ebc22e236bcb948b37c"
+    },
+    {
+      "path": "FEEL-Lab/game-runtime.js",
+      "size": 26797,
+      "sha256": "e9ea87940a02d0cc46d0932f4a992a1483265e1f4821b48183cf026227cf0cd7"
+    },
+    {
+      "path": "FEEL-Lab/header-test.cjs",
+      "size": 3917,
+      "sha256": "8caea7da4ced87403c22deca833a165a51641b7a8c606032ed25e62b0f684f06"
+    },
+    {
+      "path": "FEEL-Lab/header.js",
+      "size": 1248,
+      "sha256": "a4890ec4f1811e447c2308a57465f61249c03288ee9e5b69cfefe0683a20ec25"
+    },
+    {
+      "path": "FEEL-Lab/icons.js",
+      "size": 4065,
+      "sha256": "b43db7e7fce9713ec805e7916f44e44eed979e61265c37bca83d9fabf32afe34"
+    },
+    {
+      "path": "FEEL-Lab/index.html",
+      "size": 5700,
+      "sha256": "35e5dc7b62a83ae39caf5c67e06981ac0feef845b73af995d275c509a70b43a0"
+    },
+    {
+      "path": "FEEL-Lab/infinity.svg",
+      "size": 1018,
+      "sha256": "3e86cac5dc7b588b29621da9d088d2a67045b7d51be2e70e84b7e2d38d8cbf02"
+    },
+    {
+      "path": "FEEL-Lab/interface.js",
+      "size": 9306,
+      "sha256": "b29871164e50106cd3fefaf8aab39fc83814930b2151fcc439fdc7b0a67a12f6"
+    },
+    {
+      "path": "FEEL-Lab/kit-test.cjs",
+      "size": 6619,
+      "sha256": "43d724dd7ea1cf865fa13c80cb439aa3fc33cce33e7df72181975042e5c4c839"
+    },
+    {
+      "path": "FEEL-Lab/kit/AGENTS.md",
+      "size": 1902,
+      "sha256": "08c310c08f7dc3ad6a09d4903fc431b1383e78bba50c8891e60f2bbb9d758f02"
+    },
+    {
+      "path": "FEEL-Lab/kit/CLAUDE.md",
+      "size": 1902,
+      "sha256": "08c310c08f7dc3ad6a09d4903fc431b1383e78bba50c8891e60f2bbb9d758f02"
+    },
+    {
+      "path": "FEEL-Lab/kit/README.md",
+      "size": 20060,
+      "sha256": "06c94d156fd3f3c5cd25295cf1e852f2e18868d2073b65d071ed158e6d3cc379"
+    },
+    {
+      "path": "FEEL-Lab/kit/author.mjs",
+      "size": 3875,
+      "sha256": "4f1d5c9a74843e3bf09100ea327b28ca89c8a51ba63a716e38fbdd2034655100"
+    },
+    {
+      "path": "FEEL-Lab/kit/catalog.mjs",
+      "size": 2219,
+      "sha256": "2bf3124e7dca0a5d641f3e50ffea1b6fa065548db898288b120f5f443b1d5713"
+    },
+    {
+      "path": "FEEL-Lab/kit/cli.mjs",
+      "size": 3840,
+      "sha256": "92d2b67a6415fecfe6f1a98098670ff5e9823cde4fb6a1b9fd3b5e72a112eaa3"
+    },
+    {
+      "path": "FEEL-Lab/kit/game-profile.mjs",
+      "size": 6613,
+      "sha256": "acdebb6ffacad0eda65566409fb6feb6415dc60b0a67efbcd0de5516597e3199"
+    },
+    {
+      "path": "FEEL-Lab/kit/landing.recipe.json",
+      "size": 321,
+      "sha256": "209fef08aa74c2c7cbe103d1f7652941e95654f2db63edf175328640b4d5b5cb"
+    },
+    {
+      "path": "FEEL-Lab/kit/mcp.mjs",
+      "size": 3415,
+      "sha256": "6e8bdace804a02fafea1ceb20bc81c376fc023ce977057b838e39c356a6b5e14"
+    },
+    {
+      "path": "FEEL-Lab/kit/response.mjs",
+      "size": 1553,
+      "sha256": "7c23516a1ac820f38d6221dc3036d8229ffe189fca488064dbee028e1821631f"
+    },
+    {
+      "path": "FEEL-Lab/lab.css",
+      "size": 16794,
+      "sha256": "7c7753071aeb0eb053358c7a3854c357e770eb8465a0674b4aa7339709d3419a"
+    },
+    {
+      "path": "FEEL-Lab/library.css",
+      "size": 3467,
+      "sha256": "f1f3ca62d377ec844ab972e0140506f492e521d1e1329c949668f72a4fd0a0e2"
+    },
+    {
+      "path": "FEEL-Lab/library.js",
+      "size": 5651,
+      "sha256": "6e00d334d703d199d56a8e3e4fabf45053a275272c9e1a3824c796baf4fe64c6"
+    },
+    {
+      "path": "FEEL-Lab/live-tools.js",
+      "size": 11900,
+      "sha256": "c3feeb571510fe61ade129ba1a42ee5124c355260b6f6adfc169cfc96c03c1c9"
+    },
+    {
+      "path": "FEEL-Lab/main.js",
+      "size": 12607,
+      "sha256": "668cd8aa0755343595e2b0a3886d8d1c8517b8227236f2bbda35f3609a77827b"
+    },
+    {
+      "path": "FEEL-Lab/make-clip.cjs",
+      "size": 1367,
+      "sha256": "8e24cf7ffcbc0c45ca20ec8c57f51c39d9770e61efb0bb6a2ce39468c0c55190"
+    },
+    {
+      "path": "FEEL-Lab/make-index.cjs",
+      "size": 1431,
+      "sha256": "e18f3866e03478ffab2b9acf6a93ac0a009a46268d5007ce79a639ba7313fa1f"
+    },
+    {
+      "path": "FEEL-Lab/motion.js",
+      "size": 12095,
+      "sha256": "276c370640a63792b6ad87bd7c4909ac6261fdfc55a2c8d93a4398354f645950"
+    },
+    {
+      "path": "FEEL-Lab/navigation-test.cjs",
+      "size": 5981,
+      "sha256": "a945c5d2512c8010f9d2e5cc07e3b48f559a2d5b48da2dc8f01c94ab9fb70acf"
+    },
+    {
+      "path": "FEEL-Lab/package-kit.cjs",
+      "size": 2905,
+      "sha256": "9d69b22e43317cbd1d0186f0bde7f5ca1d6926513e9aeb041bd32b5722a3323b"
+    },
+    {
+      "path": "FEEL-Lab/package.json",
+      "size": 1344,
+      "sha256": "c75375141a19fbafba5cee9a7df80f6f1264f6183dc3547247d68c342fd8df15"
+    },
+    {
+      "path": "FEEL-Lab/palette.js",
+      "size": 467,
+      "sha256": "e1c4c3b6a92bb87d2b270e8aed988ee3172b9d526c66ec15649f0e5fbd0ee99f"
+    },
+    {
+      "path": "FEEL-Lab/playback.js",
+      "size": 8742,
+      "sha256": "4b214b8c7b440bf85f0b0cd932a43d994df9becd3d631c492bca817eabb0ea2b"
+    },
+    {
+      "path": "FEEL-Lab/pnpm-lock.yaml",
+      "size": 9627,
+      "sha256": "7bb26ed748c865930a73e34c55e87bfe2587db872302681a40d9a2148a22dd2a"
+    },
+    {
+      "path": "FEEL-Lab/post.js",
+      "size": 6720,
+      "sha256": "f53beda38ed337ef6d4d9bc9acdd08cd9097a0ac989f97d8efbe3d2f08a027ce"
+    },
+    {
+      "path": "FEEL-Lab/presets.js",
+      "size": 3635,
+      "sha256": "29e2a52df6805e0035f0647dd97b9729f6efb1e60aa17c5d3512bb75d9c5ab72"
+    },
+    {
+      "path": "FEEL-Lab/preview.cjs",
+      "size": 651,
+      "sha256": "c09715132e0843ee33aeb6a740d3d541cdcb74c786aaed83e9bb5cda49f8859d"
+    },
+    {
+      "path": "FEEL-Lab/reactive.js",
+      "size": 2387,
+      "sha256": "d7a64d115b8d46aaf0eb377fab3d24ead34fe3a870cafd8f0ad99dbb83afe8ca"
+    },
+    {
+      "path": "FEEL-Lab/release-check.cjs",
+      "size": 6444,
+      "sha256": "793aed0a5317f1536723aac12c3df8cd33f1b81e53777a74c9f70e05afcc126a"
+    },
+    {
+      "path": "FEEL-Lab/render.js",
+      "size": 8020,
+      "sha256": "f1c3c02e57f7fb9e2ec9a7a38830b513bd9a8cb656c4c595447c754eac47530f"
+    },
+    {
+      "path": "FEEL-Lab/response-test.cjs",
+      "size": 9254,
+      "sha256": "d0b20a079b771c230819e9ac2ce5cc74feb503ab0b269cb334c54f994a4ec62d"
+    },
+    {
+      "path": "FEEL-Lab/rig.js",
+      "size": 15170,
+      "sha256": "e748882c118e789fb3d9afab572d0423fc9dc2b4082d1be55887c16d15f29fce"
+    },
+    {
+      "path": "FEEL-Lab/samples.css",
+      "size": 2252,
+      "sha256": "c9454e5f320342d0db775f890aeff549dbd82dd1d8374be5d50bb666ce74b3e2"
+    },
+    {
+      "path": "FEEL-Lab/shared.js",
+      "size": 3221,
+      "sha256": "369b2d1dbdfb5a9fe3d07ab16daacaa11b1311f346077490923d58e9bd631152"
+    },
+    {
+      "path": "FEEL-Lab/skill-files.mjs",
+      "size": 909,
+      "sha256": "f1cc2308433afafab4471ce0853759195976d69e64079dc03af54121a1ce8a05"
+    },
+    {
+      "path": "FEEL-Lab/skill-test.cjs",
+      "size": 13860,
+      "sha256": "14097bd3cec31486e309df8f6d7eabdacf4edbd4d4b943185c8536967645bfc0"
+    },
+    {
+      "path": "FEEL-Lab/skill/START.md",
+      "size": 2777,
+      "sha256": "c4503f53f9e140bdb17000618230392ce44202af3d1f6b6556580b4c84906636"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/SKILL.md",
+      "size": 9251,
+      "sha256": "4b9a558815c1d4782a702a9a7a01a5a99d24471c912f371d664a094ecf486905"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/agents/openai.yaml",
+      "size": 234,
+      "sha256": "e763cb76b9398f165b0fb77e0160f099697b4eaa17cbc70a02eaeb929c96f0c0"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/author.mjs",
+      "size": 6319,
+      "sha256": "673bc36a50b2e5089d2db0bdb8b488e9f8ce4ea5ccb78a56197bb8fabad3bbcc"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/catalog.mjs",
+      "size": 73216,
+      "sha256": "efaad22bbe35825e5df24c379ce300cf33fe2e45ace423d4cbf6c4fa515f031f"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/cli.mjs",
+      "size": 3840,
+      "sha256": "92d2b67a6415fecfe6f1a98098670ff5e9823cde4fb6a1b9fd3b5e72a112eaa3"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/current.everfeel.json",
+      "size": 792,
+      "sha256": "0de8bc290040435a80f8036495fa42799ae58721c76a128de407a78cea7c833a"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/game-profile.json",
+      "size": 53,
+      "sha256": "afc9d6309ada8da7c08c8000cc2f3a02000cfbcf2aba8a9562d202a57539241d"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/game-profile.mjs",
+      "size": 6613,
+      "sha256": "acdebb6ffacad0eda65566409fb6feb6415dc60b0a67efbcd0de5516597e3199"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/runtime.mjs",
+      "size": 142354,
+      "sha256": "2c50e8a0e1bc829561b55aa203dd57b2ec3b7ead604f137068dabd67ec7bd074"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/assets/kit/standalone.js",
+      "size": 155166,
+      "sha256": "0310fff0c4924194db7773aa655d27f4165ce2531438aeafd07470785e6a3798"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/references/direction.md",
+      "size": 9361,
+      "sha256": "abbed258507690b2369cc64b5ea7dcd205cf5e86de4382ce2dc8ae37262cef4d"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/references/game.md",
+      "size": 10294,
+      "sha256": "627f834de9a1ce4a408537784a8113f6fd16d05e980b40b62e905ec3d2c94a88"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/references/workflow.md",
+      "size": 19544,
+      "sha256": "a83659430b328bb6cea06c8e8608522b14febf98801feba95d395bc728912653"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/compare.mjs",
+      "size": 17673,
+      "sha256": "ca99f1b918bafc17a57e79480066502e3148e0f2038b79965b0d11842924b7ad"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/comparison.html",
+      "size": 9699,
+      "sha256": "1968f75be11a65193d90502e030bbd687f515eabaf14afaabc7b2cd2acb004c9"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/direction.mjs",
+      "size": 25866,
+      "sha256": "1893c243d466d127b5d45ef53f1d2f096558f29c0bd6198f811d73d75af9e6d3"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/director.mjs",
+      "size": 4987,
+      "sha256": "f668b2644b3fd17ef5e1462ff57f1d63480eebc3feb97993d47483392416adfb"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/everfeel.mjs",
+      "size": 12878,
+      "sha256": "d971ce9530ae9ec0230fd46d9d45a1ff1674d9244e63d77db62ec096103e76a2"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/feedback.mjs",
+      "size": 23555,
+      "sha256": "cd8a21deb38c17dbe2a56629c9d0ef53d7816bb8546604b52dbb8328c131fc8d"
+    },
+    {
+      "path": "FEEL-Lab/skill/everfeel/scripts/playtest.mjs",
+      "size": 7171,
+      "sha256": "8b955846fae676e0fc978d12faea396bc64e2d2760091bac46dd64a121360422"
+    },
+    {
+      "path": "FEEL-Lab/skill/install.mjs",
+      "size": 2559,
+      "sha256": "29a59f4866a450e0c839451ba7f15700b4b188fb20484f36142091284556f294"
+    },
+    {
+      "path": "FEEL-Lab/skill/xqc-mode/SKILL.md",
+      "size": 1316,
+      "sha256": "52f1967cbf84d25958440a4ca6aa081a61583b26b9d190f53853acf5d40f700c"
+    },
+    {
+      "path": "FEEL-Lab/sound.js",
+      "size": 4596,
+      "sha256": "a68ea54ee91f410b5eb743b9113b0cc89b3a27b2130e4d378a2c4dbde00bb697"
+    },
+    {
+      "path": "FEEL-Lab/startup-test.cjs",
+      "size": 4768,
+      "sha256": "0cc4f91807d2b7c6f42ac627a779e83dbe4c2c9a22ff57b2240a6221c63cbc96"
+    },
+    {
+      "path": "FEEL-Lab/station-examples.js",
+      "size": 35638,
+      "sha256": "c2d1e45f28e3789bbd38bd056e92cb71048d8189c2905ddadd32d1fea1b527be"
+    },
+    {
+      "path": "FEEL-Lab/stations.js",
+      "size": 29868,
+      "sha256": "8dfab802bded100382d53e7c1d12ac019e92a76de3b5ca3e8983a835ac5f4dca"
+    },
+    {
+      "path": "FEEL-Lab/studio-flow-test.cjs",
+      "size": 6990,
+      "sha256": "39de109d3e51ca25827f61e4826de1c5cd0be177af729833e9a18dca89f536b3"
+    },
+    {
+      "path": "FEEL-Lab/studio-response.js",
+      "size": 6789,
+      "sha256": "8ce9da091e92d0e2e46a90d422cb5a6bae8184f1e068cf49fbcc241e131ed993"
+    },
+    {
+      "path": "FEEL-Lab/studio-test.cjs",
+      "size": 7585,
+      "sha256": "56f223b59610b688e4610ee3cadfe21b61fb829d61f8bbe35d0c47e6c79167a4"
+    },
+    {
+      "path": "FEEL-Lab/studio.css",
+      "size": 19624,
+      "sha256": "b975d85cceaec0840d80e7842fdb4c17d3d2ed4faf25199c8eaff0679be29119"
+    },
+    {
+      "path": "FEEL-Lab/studio.html",
+      "size": 3687,
+      "sha256": "1b4bbc89e4dd1a8aa07f16193d5029c759502c60c2728d18c49451db27aa0aec"
+    },
+    {
+      "path": "FEEL-Lab/studio.js",
+      "size": 31486,
+      "sha256": "40e1dcc0c68cd88dff1050f41ccbcff3b079de1c28d597dfda840bf085282817"
+    },
+    {
+      "path": "FEEL-Lab/survey.cjs",
+      "size": 3768,
+      "sha256": "a1b36208e552a5e70c61d6da914b24f8fd58235a6c4b5c8c9f6c489ce501c67a"
+    },
+    {
+      "path": "FEEL-Lab/swarm-brood.js",
+      "size": 5714,
+      "sha256": "02f14d81732a6545de32fe146bf267c1b29f84655e1eabcb1f945b6496d2e0a8"
+    },
+    {
+      "path": "FEEL-Lab/swarm-stage.js",
+      "size": 10762,
+      "sha256": "0322b15e041bdfab4d4685c1b07c6e8aec23674c54dbce5a61e25ae7a3f0cd04"
+    },
+    {
+      "path": "FEEL-Lab/swarm-test.cjs",
+      "size": 10017,
+      "sha256": "7a8b4e61e40e739c99c4f7c14ec88d9df6f36f34e938c122f371a485f1f38cf7"
+    },
+    {
+      "path": "FEEL-Lab/swarm.css",
+      "size": 5097,
+      "sha256": "dbd042f5166c462e154efd8af82846864723c96e2a6d7166d0369e532aa299b0"
+    },
+    {
+      "path": "FEEL-Lab/swarm.js",
+      "size": 11438,
+      "sha256": "51eee2a0f77f450b7be8d13b5d9ff15a9abd1b470e0534189c31a965a0adfc60"
+    },
+    {
+      "path": "FEEL-Lab/test.cjs",
+      "size": 9192,
+      "sha256": "c1f8261a09a6f4dca34f3cf3873e17f487d64383a3fe9d713ee6141292cdeeb1"
+    },
+    {
+      "path": "FEEL-Lab/truck-audio-test.cjs",
+      "size": 8058,
+      "sha256": "23415cfa3a120d88d31e372379990344456cbafb0752debe32a6d781815181e7"
+    },
+    {
+      "path": "FEEL-Lab/truck-audio.js",
+      "size": 3281,
+      "sha256": "5a999ae7042170564bc8446136b0ea37e9980b8694e7caa7c41617788735a3f4"
+    },
+    {
+      "path": "FEEL-Lab/truck-ramp.js",
+      "size": 2879,
+      "sha256": "7db451af189e445fe3635867fd8524d08d1cdda92b03ba6f7adf0218802d1796"
+    },
+    {
+      "path": "FEEL-Lab/truck-trail.js",
+      "size": 7989,
+      "sha256": "5f603fc6228b398dec04a0350d963b4dbd22e81abb71f917cf861fcc7c1051ce"
+    },
+    {
+      "path": "FEEL-Lab/vehicle-geometry-test.cjs",
+      "size": 15879,
+      "sha256": "db27e810b45b53340aa9d2d287199f58f253bf6ff3e208a5a547874dd49bcf71"
+    },
+    {
+      "path": "FEEL-Lab/vehicle-road.js",
+      "size": 5011,
+      "sha256": "bbe6b5f3bf5ded188a26c1dbfce15ecad217653b7720a438f1ab5467e77d1e22"
+    },
+    {
+      "path": "FEEL-Lab/vehicle-station.js",
+      "size": 23785,
+      "sha256": "714084d07cbbccc8194770c6243f7ab57ecdf99d94b15c990228f576e1ac4550"
+    },
+    {
+      "path": "FEEL-Lab/vehicle-timing.js",
+      "size": 2191,
+      "sha256": "6632964b305dded021504397b202566825e5beb8400165f435180b56756cfbbd"
+    },
+    {
+      "path": "FEEL-Lab/vehicles-browser.cjs",
+      "size": 7497,
+      "sha256": "2e1687885278ddc66505379490c41cee9d0e770d05801f5a1a141d063417928b"
+    },
+    {
+      "path": "FEEL-Lab/video.js",
+      "size": 35748,
+      "sha256": "6e7dcf4f352933747398a141f7fdc72a909bf4d0e530dfe1a360f9adab00de96"
+    },
+    {
+      "path": "FEEL-Lab/zip.mjs",
+      "size": 2052,
+      "sha256": "b126e37a65a423c9fd105ce695430317f5aae9313bccc36680fed39b7d3882f8"
+    },
+    {
+      "path": "LICENSE",
+      "size": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    },
+    {
+      "path": "README.md",
+      "size": 1525,
+      "sha256": "6938ae3c2af2fdae690cc9a973b3400244164f4588d3c7cd63692bbf034c32e7"
+    },
+    {
+      "path": "THIRD-PARTY-NOTICES.md",
+      "size": 2302,
+      "sha256": "e832643b2c638b2208d915c1527ee93be3133da5b0d76c8efa7da465c27c911c"
+    },
+    {
+      "path": "everfeel/AGENTS.md",
+      "size": 1902,
+      "sha256": "08c310c08f7dc3ad6a09d4903fc431b1383e78bba50c8891e60f2bbb9d758f02"
+    },
+    {
+      "path": "everfeel/CLAUDE.md",
+      "size": 1902,
+      "sha256": "08c310c08f7dc3ad6a09d4903fc431b1383e78bba50c8891e60f2bbb9d758f02"
+    },
+    {
+      "path": "everfeel/README.md",
+      "size": 20060,
+      "sha256": "06c94d156fd3f3c5cd25295cf1e852f2e18868d2073b65d071ed158e6d3cc379"
+    },
+    {
+      "path": "everfeel/author.mjs",
+      "size": 6319,
+      "sha256": "673bc36a50b2e5089d2db0bdb8b488e9f8ce4ea5ccb78a56197bb8fabad3bbcc"
+    },
+    {
+      "path": "everfeel/catalog.mjs",
+      "size": 73216,
+      "sha256": "efaad22bbe35825e5df24c379ce300cf33fe2e45ace423d4cbf6c4fa515f031f"
+    },
+    {
+      "path": "everfeel/cli.mjs",
+      "size": 3840,
+      "sha256": "92d2b67a6415fecfe6f1a98098670ff5e9823cde4fb6a1b9fd3b5e72a112eaa3"
+    },
+    {
+      "path": "everfeel/current.everfeel.json",
+      "size": 792,
+      "sha256": "0de8bc290040435a80f8036495fa42799ae58721c76a128de407a78cea7c833a"
+    },
+    {
+      "path": "everfeel/game-adapters.mjs",
+      "size": 4943,
+      "sha256": "cf8b8f8c0efddda9743a03d3fd1560e97bad73d026137ef41830efabaddc4728"
+    },
+    {
+      "path": "everfeel/game-profile.json",
+      "size": 53,
+      "sha256": "afc9d6309ada8da7c08c8000cc2f3a02000cfbcf2aba8a9562d202a57539241d"
+    },
+    {
+      "path": "everfeel/game-profile.mjs",
+      "size": 6613,
+      "sha256": "acdebb6ffacad0eda65566409fb6feb6415dc60b0a67efbcd0de5516597e3199"
+    },
+    {
+      "path": "everfeel/landing.everfeel.json",
+      "size": 640,
+      "sha256": "9277884e3b6604f0124a1e554c98671f2d538e1ba78d664c6d316088dc7aaad5"
+    },
+    {
+      "path": "everfeel/landing.recipe.json",
+      "size": 321,
+      "sha256": "209fef08aa74c2c7cbe103d1f7652941e95654f2db63edf175328640b4d5b5cb"
+    },
+    {
+      "path": "everfeel/mcp.mjs",
+      "size": 3415,
+      "sha256": "6e8bdace804a02fafea1ceb20bc81c376fc023ce977057b838e39c356a6b5e14"
+    },
+    {
+      "path": "everfeel/runtime.mjs",
+      "size": 142354,
+      "sha256": "2c50e8a0e1bc829561b55aa203dd57b2ec3b7ead604f137068dabd67ec7bd074"
+    },
+    {
+      "path": "everfeel/standalone.js",
+      "size": 155166,
+      "sha256": "0310fff0c4924194db7773aa655d27f4165ce2531438aeafd07470785e6a3798"
+    }
+  ]
+}

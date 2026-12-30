@@ -1,0 +1,62 @@
+.tabs{display:flex;gap:2px;flex:none;margin:14px 0;background:#090b0e;border:1px solid #2a2f35;padding:3px;border-radius:9px}
+.tabs button{font-size:12px;flex:1;padding:9px 4px;color:var(--muted);border-radius:6px;gap:5px;font-weight:600}
+.tabs button b{font:11px var(--mono);color:var(--accent)}
+.tabs button[aria-pressed=true]{background:#292f36;color:#fff}
+#catalog,.library nav{display:none}
+.library #catalog{display:flex;flex:1;flex-direction:column;min-height:0;gap:9px}
+.library{--side:clamp(270px,22vw,325px)}
+#query,#category{width:100%;background:#181b20;border:1px solid #323942;border-radius:7px;padding:0 10px;color:#ebeff5;font-size:13px;height:36px;margin:0;flex:none}
+.find{position:relative}
+.find span{position:absolute;right:9px;top:7px;color:#afb7c4;font-size:12px;border:1px solid #383e46;padding:1px 6px;border-radius:4px;pointer-events:none}
+.find:focus-within span,#query:not(:placeholder-shown)+span{display:none}
+#matches{color:var(--muted);font:12px var(--mono);padding:4px 2px}
+#entries{overflow:auto;scrollbar-color:#353a44 transparent;scrollbar-width:thin}
+#entries button{width:100%;white-space:normal;text-align:left;justify-content:flex-start;padding:10px 8px;font-size:13px;color:#c9cfd7;border-radius:6px;line-height:1.35;gap:10px;outline-offset:-2px}
+#entries [data-group]{font-weight:500;font-size:13.5px;min-height:38px}
+#entries [data-group] svg:first-child{color:var(--tint)}
+#entries small{margin-left:auto;color:#929aa8;font:12px var(--mono)}
+#entries [aria-expanded=true]{color:white;background:#22252c}
+#entries [aria-expanded=true] svg:last-child{transform:rotate(90deg)}
+#entries [aria-expanded=false]:has(+ div [aria-current=true]){color:var(--accent)}
+#entries [data-key]{padding-left:20px}
+#entries span{font:11px var(--mono);color:#8c95a2}
+#entries [aria-current=true]{background:var(--accent-soft);color:var(--accent)}
+#entries [aria-current=true] span{color:inherit}
+#reading{font:13px var(--mono);color:var(--accent);margin:0 20px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.library h2{font-size:clamp(21px,2.1vw,34px);max-width:61cqw;letter-spacing:-.8px;text-wrap:balance}
+.library .intro{z-index:2;text-shadow:0 1px 7px #040810}
+.library #description{max-width:35cqw;font-size:13px}
+.library .index{font-size:11px}
+/* Reserve space for "Post effects" so the next arrow stays put across categories. */
+.library #kind{width:calc(12ch + 12px);text-align:center}
+.library .actions,.library .utilities{z-index:3}
+.library #cue{z-index:3}
+@container(max-width:780px){
+ .library #description{max-width:63cqw;font-size:12px}
+ .library h2{font-size:21px;margin:6px 0}
+ .library .utilities{gap:5px}
+ .library .fps{display:none}
+}
+@container(max-width:600px){
+ .library h2{max-width:90cqw;font-size:20px}
+ .library #description{max-width:90cqw;line-height:1.25}
+ .library .index{letter-spacing:.6px;font-size:10px;gap:5px}
+ .library .actions{bottom:14px}
+}
+@container(max-width:480px){.expanded.library #kind{display:none}}
+@container(max-width:380px){.expanded.library .total{display:none}}
+@media(max-width:940px){.library aside{width:min(90vw,310px)}}
+@media(max-width:820px){
+ .library #reading{font-size:11px;margin:0 4px}
+ .library #controls .panelTitle h3{font-size:13px}
+}
+@media(max-width:600px){
+ .library #controls .panelTitle h3,.library #controls .panelTitle .grow{display:none}
+ .library #reading{flex:1}
+}
+@media(max-height:510px){
+ .library #reading{display:none}
+ .tabs{margin:5px 0}
+}
+
+

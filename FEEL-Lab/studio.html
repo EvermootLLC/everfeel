@@ -1,0 +1,63 @@
+<aside id="bank">
+ <div class="strip"><h2>Feedbacks</h2><b class="count">205</b><div class="push"></div><button class="mobile dismiss" data-i="close" title="Close library"></button></div>
+ <div class="search"><i data-i="search"></i><input type="search" id="filter" placeholder="Search feedbacks" aria-label="Search feedbacks" autocomplete="off"><kbd>/</kbd></div>
+ <div id="tree"></div>
+ <div class="tip">Click to add at playhead or drag to timeline</div>
+</aside>
+<main id="stage">
+ <div id="viewport"></div><div id="layers"></div>
+ <div class="stagebar">
+  <div class="sequenceName">
+   <button id="title" title="Rename sequence"><span></span><i data-i="pencil"></i></button>
+   <span id="dirty" title="Unsaved changes"></span>
+  </div>
+  <span class="line"></span>
+  <button id="playAll" title="Play the full sequence from the beginning"><i data-i="play"></i>Play all</button>
+  <button id="solo" title="Preview only the selected clip" aria-pressed="false">Preview clip</button><div class="push"></div>
+  <div class="presetActions">
+   <button id="presets" class="bordered" title="Open presets" aria-label="Open presets"><i data-i="folder"></i><span>Presets</span></button>
+   <button id="save" class="primary" title="Save preset (Ctrl+S)" aria-label="Save preset"><i data-i="save"></i><span>Save preset</span></button>
+  </div>
+  <span class="line"></span>
+  <button id="home" data-i="focus" title="Reset camera"></button>
+  <button id="expand" data-i="expand" title="Expand preview (E)"></button>
+ </div>
+ <div class="viewHint"><i data-i="mouse"></i>Drag to orbit <span>·</span> Scroll to zoom</div>
+ <span id="frames"></span>
+ <span id="added" role="status"></span>
+</main>
+<aside id="inspect">
+ <div class="strip"><h2>Inspector</h2><div class="push"></div><button id="reset" data-i="reset" title="Restore clip defaults"></button><button class="compact dismiss" data-i="close" title="Close inspector"></button></div>
+ <div id="props"></div>
+</aside>
+<section id="edit">
+ <div class="tools">
+  <div class="timelineLabel"><i data-i="timeline"></i><h2>Timeline</h2><span id="trackCount" class="count"></span></div>
+  <button class="compact" id="openInspector" data-i="sliders" title="Clip inspector"></button>
+  <button id="undo" data-i="undo" title="Undo (Ctrl+Z)"></button><button id="redo" data-i="redo" title="Redo (Ctrl+Shift+Z)"></button>
+  <span class="line"></span>
+  <button id="back" data-i="rewind" title="Return to start (Home)"></button>
+  <button id="play" class="primary" data-i="play" title="Play (Space)"></button>
+  <button id="forward" data-i="end" title="Go to end (End)"></button>
+  <button id="loop" data-i="loop" aria-pressed="false" title="Loop playback (L)"></button>
+  <div class="clock"><span id="now"></span> / <button id="length" title="Set sequence duration"></button></div>
+  <div class="push"></div>
+  <button id="snap" aria-pressed="true" data-i="snap" title="Snap to 50 ms grid (S)"></button>
+  <span class="line"></span>
+  <button id="out" data-i="minus" title="Zoom out"></button>
+  <input id="zoom" type="range" min="1" max="6" step=".1" value="1" aria-label="Timeline zoom">
+  <button id="in" data-i="plus" title="Zoom in"></button>
+  <button id="fit" data-i="expand" title="Fit timeline"></button>
+ </div>
+ <div id="scroll">
+  <div id="tracks">
+   <div id="scale"><button id="add"><i data-i="plus"></i>Add feedback</button><div id="ruler"></div></div>
+   <div id="rows"></div>
+   <div id="cursor"><i></i></div>
+   <div id="dropLine"></div>
+  </div>
+ </div>
+</section>
+<button id="veil" aria-label="Close drawer"></button>
+<dialog id="modal" aria-labelledby="dialogTitle"><div id="dialogBody"></div></dialog>
+<div id="note" role="status"></div>

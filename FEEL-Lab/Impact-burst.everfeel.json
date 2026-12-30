@@ -1,0 +1,48 @@
+{
+  "format": "EverFeel",
+  "version": 1,
+  "name": "Impact burst",
+  "length": 3000,
+  "clips": [
+    {
+      "id": 162,
+      "start": 0,
+      "duration": 1500,
+      "value": 32,
+      "ease": "Ease in-out",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 400,
+      "duration": 1350,
+      "value": 91,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 26,
+      "start": 500,
+      "duration": 1000,
+      "value": 42,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 500,
+      "duration": 650,
+      "value": 2,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 82,
+      "start": 250,
+      "duration": 2250,
+      "value": 48,
+      "ease": "Pulse",
+      "muted": false
+    }
+  ]
+}

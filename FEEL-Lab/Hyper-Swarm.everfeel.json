@@ -1,0 +1,584 @@
+{
+  "format": "EverFeel",
+  "version": 1,
+  "name": "xQc / Hyper Swarm",
+  "length": 10000,
+  "clips": [
+    {
+      "id": 159,
+      "start": 0,
+      "duration": 1480,
+      "value": 16,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 162,
+      "start": 80,
+      "duration": 850,
+      "value": 22,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 120,
+      "duration": 1260,
+      "value": 24,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 120,
+      "duration": 240,
+      "value": 3,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 65,
+      "start": 0,
+      "duration": 2500,
+      "value": 28,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 27,
+      "start": 70,
+      "duration": 1460,
+      "value": 19,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 28,
+      "start": 250,
+      "duration": 1880,
+      "value": 5,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 850,
+      "duration": 300,
+      "value": 21,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 850,
+      "duration": 210,
+      "value": 9,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 890,
+      "duration": 360,
+      "value": 15,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 159,
+      "start": 2500,
+      "duration": 1480,
+      "value": 22,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 162,
+      "start": 2580,
+      "duration": 850,
+      "value": 28,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 2620,
+      "duration": 1260,
+      "value": 40,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 2620,
+      "duration": 240,
+      "value": 0,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 65,
+      "start": 2500,
+      "duration": 2500,
+      "value": 34,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 27,
+      "start": 2570,
+      "duration": 1460,
+      "value": 10,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 28,
+      "start": 2750,
+      "duration": 1880,
+      "value": 11,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 3350,
+      "duration": 300,
+      "value": 30,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 3350,
+      "duration": 210,
+      "value": 15,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 3390,
+      "duration": 360,
+      "value": 22,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 3760,
+      "duration": 300,
+      "value": 30,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 3760,
+      "duration": 210,
+      "value": 15,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 3800,
+      "duration": 360,
+      "value": 22,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 159,
+      "start": 5000,
+      "duration": 1480,
+      "value": 28,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 162,
+      "start": 5080,
+      "duration": 850,
+      "value": 34,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 5120,
+      "duration": 1260,
+      "value": 56,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 5120,
+      "duration": 240,
+      "value": 2,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 65,
+      "start": 5000,
+      "duration": 2500,
+      "value": 40,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 27,
+      "start": 5070,
+      "duration": 1460,
+      "value": 13,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 28,
+      "start": 5250,
+      "duration": 1880,
+      "value": 7,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 5850,
+      "duration": 300,
+      "value": 39,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 5850,
+      "duration": 210,
+      "value": 21,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 5890,
+      "duration": 360,
+      "value": 29,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 5850,
+      "duration": 330,
+      "value": 32,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 5850,
+      "duration": 195,
+      "value": 2,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 6260,
+      "duration": 300,
+      "value": 39,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 6260,
+      "duration": 210,
+      "value": 21,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 6300,
+      "duration": 360,
+      "value": 29,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 6260,
+      "duration": 330,
+      "value": 32,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 6260,
+      "duration": 195,
+      "value": 2,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 6670,
+      "duration": 300,
+      "value": 39,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 6670,
+      "duration": 210,
+      "value": 21,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 6710,
+      "duration": 360,
+      "value": 29,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 6670,
+      "duration": 330,
+      "value": 32,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 6670,
+      "duration": 195,
+      "value": 2,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 159,
+      "start": 7500,
+      "duration": 1480,
+      "value": 34,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 162,
+      "start": 7580,
+      "duration": 850,
+      "value": 40,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 7620,
+      "duration": 1260,
+      "value": 72,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 7620,
+      "duration": 240,
+      "value": 1,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 65,
+      "start": 7500,
+      "duration": 2500,
+      "value": 46,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 27,
+      "start": 7570,
+      "duration": 1460,
+      "value": 24,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 28,
+      "start": 7750,
+      "duration": 1880,
+      "value": 14,
+      "ease": "Pulse",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 8350,
+      "duration": 300,
+      "value": 48,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 8350,
+      "duration": 210,
+      "value": 27,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 8390,
+      "duration": 360,
+      "value": 36,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 8350,
+      "duration": 330,
+      "value": 17,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 8350,
+      "duration": 195,
+      "value": 3,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 8760,
+      "duration": 300,
+      "value": 48,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 8760,
+      "duration": 210,
+      "value": 27,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 8800,
+      "duration": 360,
+      "value": 36,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 8760,
+      "duration": 330,
+      "value": 17,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 8760,
+      "duration": 195,
+      "value": 3,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 9170,
+      "duration": 300,
+      "value": 48,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 9170,
+      "duration": 210,
+      "value": 27,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 9210,
+      "duration": 360,
+      "value": 36,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 9170,
+      "duration": 330,
+      "value": 17,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 9170,
+      "duration": 195,
+      "value": 3,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 164,
+      "start": 9580,
+      "duration": 300,
+      "value": 48,
+      "ease": "Ease out",
+      "muted": false
+    },
+    {
+      "id": 158,
+      "start": 9580,
+      "duration": 210,
+      "value": 27,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 69,
+      "start": 9620,
+      "duration": 360,
+      "value": 36,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 29,
+      "start": 9580,
+      "duration": 330,
+      "value": 17,
+      "ease": "Linear",
+      "muted": false
+    },
+    {
+      "id": 25,
+      "start": 9580,
+      "duration": 195,
+      "value": 1,
+      "ease": "Linear",
+      "muted": false
+    }
+  ]
+}

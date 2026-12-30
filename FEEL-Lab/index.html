@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>EverFeel</title>
+<link rel="icon" type="image/svg+xml" href="infinity.svg">
+<style>/* styles */</style>
+<style>/* brand */</style>
+</head>
+<body>
+<header>
+  <button id="menu" class="browse" title="Browse stations and feedbacks" aria-expanded="false" aria-controls="stations" data-icon="menu"></button>
+  <button type="button" class="brand" aria-label="EverFeel. Press three times for xQc mode" aria-haspopup="dialog"><b>EverFeel</b></button>
+  <div class="views" role="navigation" aria-label="EverFeel views">
+    <button id="showStations" aria-current="page">Stations</button>
+    <a href="#studio" class="returnStudio">Studio</a>
+  </div>
+  <div class="grow"></div>
+  <button id="downloadSkill" title="Download skill" aria-label="Download skill" aria-haspopup="dialog"><i data-icon="download"></i><span>Download</span></button>
+  <button id="ai" title="AI Kit" aria-label="AI Kit" aria-haspopup="dialog"><i data-icon="bolt"></i><span>AI Kit</span></button>
+  <button class="aux shortcuts" id="keys" aria-label="Keyboard shortcuts and accessibility" title="Keyboard shortcuts and accessibility" aria-haspopup="dialog"><i data-icon="keyboard"></i><span>Shortcuts</span></button>
+  <button class="aux sound" id="audio" title="Mute sound (M)" aria-label="Sound" aria-pressed="true"></button>
+  <button id="feel" role="switch" aria-checked="true" aria-label="EverFeel" title="Toggle EverFeel (F)"><span>EverFeel</span><strong>ON</strong><i class="switch"></i></button>
+</header>
+<aside id="stations" aria-label="Example browser">
+  <div class="tabs">
+    <button id="demos" aria-pressed="true">Stations <b>25</b></button>
+    <button id="library" aria-pressed="false" title="Feedback library (B)">Feedbacks <b>205</b></button>
+  </div>
+  <nav></nav>
+  <div id="catalog">
+    <div class="find"><input id="query" type="search" aria-label="Search feedbacks" placeholder="Search feedbacks…" autocomplete="off"><span>/</span></div>
+    <select id="category" aria-label="Category"></select>
+    <div id="matches"></div>
+    <div id="entries"></div>
+  </div>
+</aside>
+<button id="curtain" aria-label="Close stations"></button>
+<main>
+  <section id="stage" aria-label="Interactive 3D demonstration">
+    <div id="display"><noscript>Enable JavaScript to run EverFeel.</noscript></div>
+    <div class="intro">
+      <div class="index">
+        <button id="previousStation" class="stationArrow" aria-label="Previous station" aria-keyshortcuts="ArrowLeft" title="Previous station (←)"><i data-icon="left"></i></button>
+        <span id="kind">Station</span> <span id="number">01</span><span class="total">/ 25</span>
+        <button id="nextStation" class="stationArrow" aria-label="Next station" aria-keyshortcuts="ArrowRight" title="Next station (→)"><i data-icon="right"></i></button>
+      </div>
+      <h2 aria-live="polite" aria-atomic="true"></h2>
+      <p id="description" aria-live="polite"></p>
+    </div>
+    <div class="utilities">
+      <div class="fps"><i data-icon="pulse"></i><span id="fps">–</span> FPS</div>
+      <button class="square" id="home" title="Reset camera (R)" data-icon="focus"></button>
+      <button class="square" id="expand" title="Expand viewport (E)" data-icon="expand"></button>
+    </div>
+    <div id="overlay"></div>
+    <output id="cue" aria-live="polite"></output>
+    <div class="actions">
+      <div class="hints"><i data-icon="mouse"></i>Drag to orbit <span></span> Scroll to zoom</div>
+      <button id="trigger"><i data-icon="play"></i><span></span><kbd>Space</kbd></button>
+      <button id="loop" role="switch" aria-checked="false" title="Auto-loop (L)"><i data-icon="loop"></i>Auto-loop<i class="switch"></i></button>
+    </div>
+    <div id="examples" role="group" aria-label="Station examples">
+      <button aria-pressed="true" aria-keyshortcuts="1">1</button>
+      <button aria-pressed="false" aria-keyshortcuts="2">2</button>
+      <button aria-pressed="false" aria-keyshortcuts="3">3</button>
+    </div>
+  </section>
+  <section id="controls" aria-label="Station controls">
+    <div class="panelTitle"><i data-icon="sliders"></i><h3>Feedback controls</h3><div class="grow"></div><span id="reading"></span>
+      <button id="reset" title="Restore station defaults"><i data-icon="reset"></i>Reset</button>
+    </div>
+    <div id="parameters"></div>
+  </section>
+</main>
+<dialog id="shortcuts" aria-labelledby="helpTitle">
+  <div class="panelTitle"><h3 id="helpTitle">Keyboard shortcuts</h3><div class="grow"></div><button class="square" id="close" data-icon="close" title="Close"></button></div>
+  <dl>
+    <dt>Switch stations / feedbacks</dt><dd><kbd>B</kbd></dd>
+    <dt>Search the library</dt><dd><kbd>/</kbd></dd>
+    <dt>Run action</dt><dd><kbd>Space</kbd></dd>
+    <dt>Station example</dt><dd><kbd>1</kbd> <kbd>2</kbd> <kbd>3</kbd></dd>
+    <dt>Previous / next station or feedback</dt><dd><kbd>←</kbd> <kbd>→</kbd></dd>
+    <dt>Toggle EverFeel</dt><dd><kbd>F</kbd></dd>
+    <dt>Auto-loop</dt><dd><kbd>L</kbd></dd>
+    <dt>Mute sound</dt><dd><kbd>M</kbd></dd>
+    <dt>Reset camera</dt><dd><kbd>R</kbd></dd>
+    <dt>Expand / restore viewport</dt><dd><kbd>E</kbd></dd>
+    <dt>Close panel or exit expanded view</dt><dd><kbd>Esc</kbd></dd>
+  </dl>
+  <button role="switch" id="motion" aria-checked="false">Reduce motion <i class="switch"></i></button>
+  <p>Stops camera shake and decorative movement. Action results still appear.</p>
+</dialog>
+<dialog id="modal" aria-labelledby="dialogTitle"><div id="dialogBody"></div></dialog>
+<!-- license -->
+<script>/* script */</script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+ "name":"Shard charge",
+ "clips":[
+  {"effect":"scale-spring","duration":460,"value":54,"ease":"Pulse"},
+  {"effect":"particle-burst","duration":700,"value":69},
+  {"effect":"point-light","duration":460,"value":72},
+  {"effect":"sound-hit","duration":280,"value":"Ping"},
+  {"effect":"camera-shake","duration":190,"value":22},
+  {"effect":"soft-bloom","duration":420,"value":42,"ease":"Pulse"},
+  {"effect":"styling-scale","duration":300,"value":38,"ease":"Pulse"},
+  {"effect":"metal-finish","duration":480,"value":86,"ease":"Pulse"},
+  {"effect":"spawn-copies","duration":580,"value":5,"ease":"Pulse"},
+  {"effect":"event-sequence","duration":540}
+ ]
+}

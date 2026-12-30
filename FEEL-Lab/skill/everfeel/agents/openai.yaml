@@ -1,0 +1,4 @@
+interface:
+  display_name: "EverFeel"
+  short_description: "Add and playtest game feel in Three.js games"
+  default_prompt: "Use $everfeel to inspect my Three.js game, match its art direction, add game feel and test the results."

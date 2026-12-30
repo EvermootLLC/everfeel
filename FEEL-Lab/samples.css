@@ -1,0 +1,26 @@
+.sample{position:absolute;left:50%;top:48%;width:min(420px,83cqw);height:min(218px,33cqh);transform:translate(-50%,-50%);display:grid;place-items:center;font-size:clamp(14px,2cqw,23px);text-align:center}
+.textSample{color:var(--accent);font:normal 2.1em Georgia,serif;text-shadow:0 2px 12px #000a;white-space:pre;line-height:1.1;letter-spacing:-.04em}
+.widget,.behind{border:2px solid var(--accent);width:72%;height:69%;border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.77em;color:var(--accent);font-weight:600;box-shadow:0 12px 35px #0005,inset 0 0 0 3px var(--accent-edge);background:linear-gradient(135deg,#ffffff09,transparent 58%,#0002) #1c1e22}
+.behind{position:absolute;color:#fff3d7;background:#543824;border-color:#dda366}
+.behind[hidden]{display:none}
+.widget{z-index:1}
+.emblem{height:1.72em;width:1.72em;background:var(--accent);transform:rotate(45deg);border-radius:.12em}
+.emblem.texture{background:linear-gradient(90deg,#ffdc92 50%,#93551e 50%) repeat;background-size:12px 100%}
+.emblem.alternate{border-radius:50%;background:#ffecbf}
+.widget.success{background:#785126;color:#fff5df;border-radius:45px}
+.widget.floating{box-shadow:none;background:none;border:0;font-size:1.8em}
+.floating .emblem{display:none}
+.cursorZone,.hitTest{pointer-events:auto;cursor:pointer}
+.sample video{width:100%;max-height:100%;border-radius:10px;border:1px solid var(--accent-edge)}
+@container(max-width:600px){.sample{top:53%}}
+
+.monitor{background:#101113ed;display:flex;flex-direction:column;justify-content:center;padding:16px 22px;border:1px solid var(--accent-edge);border-radius:13px;gap:10px}
+.monitor div{width:100%;display:flex;justify-content:space-between;color:#dedad2;font:12px var(--mono)}
+.monitor b{color:var(--accent);letter-spacing:1px}
+.monitor canvas{position:static;width:100%;height:50%;cursor:auto;min-height:0}
+.motor{font-size:12px;pointer-events:auto;color:var(--accent);padding:5px 10px;border:1px solid #9c7842;border-radius:6px}
+.motor:disabled{pointer-events:none;color:var(--muted);border-color:#393c40}
+/* The reduced-motion action cue shares the compact badge's reading area. */
+@container(max-width:535px){
+ #overlay:has(+ #cue:not(:empty)) .badge{visibility:hidden}
+}
