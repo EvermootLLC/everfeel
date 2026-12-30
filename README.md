@@ -12,16 +12,18 @@ Works with **Codex, Claude Code, and Grok Bot**.
 
 ## Get started
 
-Download your agent’s ZIP and extract the `everfeel` folder into the directory shown below, relative to your game’s root.
+| Download | Message to copy |
+| --- | --- |
+| **[Codex ↓](https://raw.githubusercontent.com/EvermootLLC/everfeel/main/EverFeel-Codex.zip)** | `Install EverFeel for this game. Extract EverFeel-Codex.zip into .agents/skills/ and check that everfeel/SKILL.md is there.` |
+| **[Claude Code ↓](https://raw.githubusercontent.com/EvermootLLC/everfeel/main/EverFeel-Claude.zip)** | `Install EverFeel for this game. Extract EverFeel-Claude.zip into .claude/skills/ and check that everfeel/SKILL.md is there.` |
+| **[Grok Bot ↓](https://raw.githubusercontent.com/EvermootLLC/everfeel/main/EverFeel-Grok.zip)** | `Install EverFeel for this game. Extract EverFeel-Grok.zip into .grok/skills/ and check that everfeel/SKILL.md is there.` |
 
-| Agent | Download | Extract into | Start with |
-| --- | --- | --- | --- |
-| Codex | [EverFeel-Codex.zip](EverFeel-Codex.zip) | `.agents/skills/` | `$everfeel` |
-| Claude Code | [EverFeel-Claude.zip](EverFeel-Claude.zip) | `.claude/skills/` | `/everfeel` |
-| Grok Bot | [EverFeel-Grok.zip](EverFeel-Grok.zip) | `.grok/skills/` | “Use EverFeel” |
+1. **Download the ZIP for your agent** and move it from Downloads into your game’s main folder. Leave it zipped.
+2. **Open that folder in your coding assistant.** Copy the message next to your download and send it to your agent.
+3. **Start a new chat** in the same project once your agent confirms the install. Try this prompt.
 
-The skill’s local tools require Node.js 18 or newer. Start a fresh session in your project and try this prompt.
+> Use EverFeel to give my game more impact and personality.
 
-> “Use EverFeel to give my game more impact and personality.”
+EverFeel’s tools need Node.js 18 or newer. If you’re unsure, ask your agent to check.
 
-[Setup guide](FEEL-Lab/skill/START.md) · [Visual A/B testing](FEEL-Lab/skill/everfeel/references/workflow.md#visual-ab-comparison) · [Offline demo](EverFeel.html) · [Build and test](FEEL-Lab/README.md#development-and-checks) · [Third-party notices](THIRD-PARTY-NOTICES.md)
+[Advanced setup](FEEL-Lab/skill/START.md) · [Visual A/B testing](FEEL-Lab/skill/everfeel/references/workflow.md#visual-ab-comparison) · [Offline demo](EverFeel.html) · [Build and test](FEEL-Lab/README.md#development-and-checks) · [Third-party notices](THIRD-PARTY-NOTICES.md)

@@ -37,7 +37,16 @@ for(const {path:name,size,sha256} of manifest.files){
  const data=read(name)
  assert(data.length===size&&digest(data)===sha256,'Changed release file '+name)
  if(name.endsWith('.zip'))continue
- const text=new TextDecoder('utf-8',{fatal:true}).decode(data)
+ let text=new TextDecoder('utf-8',{fatal:true}).decode(data)
+ // Verify the three README downloads and check their targets against the local inventory.
+ if(name==='README.md'){
+  for(const agent of ['Codex','Claude','Grok']){
+   const file='EverFeel-'+agent+'.zip'
+   const direct='](https:'+'//raw.githubusercontent.com/EvermootLLC/everfeel/main/'+file+')'
+   assert(text.includes(direct),'Missing direct download for '+agent)
+   text=text.replace(direct,']('+file+')')
+  }
+ }
  // The repository license contains two Apache attribution URLs.
  audit(name,name==='LICENSE'?text.replace(/^\s*http[:]\/\/www\.apache\.org\/licenses\/(?:LICENSE-2\.0)?\s*$/gm,''):text)
  if(name.endsWith('.md')){

@@ -1,6 +1,6 @@
 {
   "format": "EverFeel release 1",
-  "sourceSHA256": "22b2860fbba946f5198ca8281ac4716a174e304f47e405aced9576d8c2b25e60",
+  "sourceSHA256": "27590e6179553dae2b178f852d445e4df9600c7fe1fa8d24768df3e6ad0645c6",
   "target": "WebGL 2 or Canvas 2D preview",
   "entry": "EverFeel.html",
   "toolchain": {
@@ -458,8 +458,8 @@
     },
     {
       "path": "FEEL-Lab/release-check.cjs",
-      "size": 6444,
-      "sha256": "793aed0a5317f1536723aac12c3df8cd33f1b81e53777a74c9f70e05afcc126a"
+      "size": 6859,
+      "sha256": "53808930e6cb9fc706ddc9f0b9d1b7fb55fc82c3ad06a4eee063f3fe65021e65"
     },
     {
       "path": "FEEL-Lab/render.js",
@@ -758,8 +758,8 @@
     },
     {
       "path": "README.md",
-      "size": 1525,
-      "sha256": "6938ae3c2af2fdae690cc9a973b3400244164f4588d3c7cd63692bbf034c32e7"
+      "size": 2085,
+      "sha256": "c70281cb4cb484fca696a0b24489d9e6bb60e7cec66ee4970ca9296833e7749b"
     },
     {
       "path": "THIRD-PARTY-NOTICES.md",
